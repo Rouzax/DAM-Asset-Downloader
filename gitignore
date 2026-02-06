@@ -1,0 +1,14 @@
+# Downloaded assets
+DAM_Downloads/
+*.psd
+
+# Cookie files (contain session tokens)
+dam-cookie.txt
+*.cookie
+
+# CSV metadata exports
+*.csv
+
+# OS files
+Thumbs.db
+.DS_Store
